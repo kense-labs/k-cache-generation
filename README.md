@@ -1,6 +1,6 @@
 # k-cache-generation
 
-K0694 · 代次失效 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0694 · 代次失效 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 代次(Epoch) O(1) 缓存整体失效引擎，推进当前代次即逻辑失效全部旧代次条目，拒绝非正步长。
 
@@ -11,7 +11,7 @@ K0694 · 代次失效 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import cache_generation;`：
 
 ```sh
-k add kense-labs/k-cache-generation --version "^0.1.0"
+k add kense-labs/k-cache-generation --version "^0.1.1"
 k lock
 k audit
 ```
